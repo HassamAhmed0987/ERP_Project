@@ -1,0 +1,434 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Faseeh Hasan",
+      "email": "admin@myerp.com",
+      "password": "123456",
+      "role": "Administrator",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Ali Raza",
+      "email": "cashier@myerp.com",
+      "password": "123456",
+      "role": "Cashier",
+      "status": "active"
+    }
+  ],
+
+  "roles": [
+    {
+      "id": 1,
+      "name": "Administrator",
+      "description": "Full system access"
+    },
+    {
+      "id": 2,
+      "name": "Cashier",
+      "description": "POS and sales access"
+    },
+    {
+      "id": 3,
+      "name": "Inventory Manager",
+      "description": "Inventory and purchase access"
+    }
+  ],
+
+  "customers": [
+    {
+      "id": 1,
+      "name": "Walk-in Customer",
+      "type": "retail",
+      "phone": "03001234567",
+      "email": "",
+      "address": ""
+    },
+    {
+      "id": 2,
+      "name": "Ahmed Traders",
+      "type": "wholesaler",
+      "phone": "03111234567",
+      "email": "ahmedtraders@gmail.com",
+      "address": "Saddar, Karachi"
+    },
+    {
+      "id": 3,
+      "name": "Ali Retail Store",
+      "type": "retailer",
+      "phone": "03221234567",
+      "email": "aliretail@gmail.com",
+      "address": "North Nazimabad, Karachi"
+    }
+  ],
+
+  "suppliers": [
+    {
+      "id": 1,
+      "name": "ABC Food Suppliers",
+      "phone": "03331234567",
+      "email": "abcfoods@gmail.com",
+      "address": "Jodia Bazaar, Karachi",
+      "balance": 25000,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Fresh Drinks Distributor",
+      "phone": "03451234567",
+      "email": "freshdrinks@gmail.com",
+      "address": "Gulshan, Karachi",
+      "balance": 12000,
+      "status": "active"
+    }
+  ],
+
+  "categories": [
+    {
+      "id": 1,
+      "name": "Burgers",
+      "description": "Burger products",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Pizza",
+      "description": "Pizza products",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "Drinks",
+      "description": "Cold drinks and beverages",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "Desserts",
+      "description": "Sweet items",
+      "status": "active"
+    }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Zinger Burger",
+      "categoryId": 1,
+      "price": 550,
+      "costPrice": 320,
+      "stock": 35,
+      "minStock": 10,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Beef Burger",
+      "categoryId": 1,
+      "price": 650,
+      "costPrice": 400,
+      "stock": 22,
+      "minStock": 8,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "name": "Chicken Pizza",
+      "categoryId": 2,
+      "price": 1200,
+      "costPrice": 750,
+      "stock": 15,
+      "minStock": 5,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "French Fries",
+      "categoryId": 1,
+      "price": 250,
+      "costPrice": 120,
+      "stock": 50,
+      "minStock": 15,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "name": "Coca Cola",
+      "categoryId": 3,
+      "price": 120,
+      "costPrice": 80,
+      "stock": 80,
+      "minStock": 20,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "name": "Pepsi",
+      "categoryId": 3,
+      "price": 120,
+      "costPrice": 80,
+      "stock": 65,
+      "minStock": 20,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1629203849820-fdd70d49c38e",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "name": "Chocolate Cake",
+      "categoryId": 4,
+      "price": 350,
+      "costPrice": 180,
+      "stock": 4,
+      "minStock": 10,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "name": "Ice Cream",
+      "categoryId": 4,
+      "price": 200,
+      "costPrice": 100,
+      "stock": 0,
+      "minStock": 10,
+      "unit": "pcs",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb",
+      "status": "inactive"
+    }
+  ],
+
+  "orders": [
+    {
+      "id": 1,
+      "orderNumber": "ORD-1001",
+      "customerId": 1,
+      "userId": 2,
+      "date": "2026-08-10",
+      "subtotal": 1100,
+      "discount": 100,
+      "tax": 0,
+      "total": 1000,
+      "paymentMethod": "cash",
+      "paymentStatus": "paid",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "orderNumber": "ORD-1002",
+      "customerId": 3,
+      "userId": 2,
+      "date": "2026-08-10",
+      "subtotal": 1200,
+      "discount": 0,
+      "tax": 0,
+      "total": 1200,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "status": "completed"
+    },
+    {
+      "id": 3,
+      "orderNumber": "ORD-1003",
+      "customerId": 1,
+      "userId": 2,
+      "date": "2026-08-11",
+      "subtotal": 700,
+      "discount": 50,
+      "tax": 0,
+      "total": 650,
+      "paymentMethod": "cash",
+      "paymentStatus": "paid",
+      "status": "completed"
+    }
+  ],
+
+  "orderItems": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "productId": 1,
+      "quantity": 2,
+      "price": 550,
+      "total": 1100
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "productId": 3,
+      "quantity": 1,
+      "price": 1200,
+      "total": 1200
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "productId": 2,
+      "quantity": 1,
+      "price": 650,
+      "total": 650
+    }
+  ],
+
+  "purchases": [
+    {
+      "id": 1,
+      "purchaseNumber": "PUR-1001",
+      "supplierId": 1,
+      "date": "2026-08-08",
+      "subtotal": 19000,
+      "discount": 500,
+      "total": 18500,
+      "paymentStatus": "partial",
+      "paidAmount": 10000,
+      "remainingAmount": 8500,
+      "status": "received"
+    },
+    {
+      "id": 2,
+      "purchaseNumber": "PUR-1002",
+      "supplierId": 2,
+      "date": "2026-08-09",
+      "subtotal": 12000,
+      "discount": 0,
+      "total": 12000,
+      "paymentStatus": "paid",
+      "paidAmount": 12000,
+      "remainingAmount": 0,
+      "status": "received"
+    }
+  ],
+
+  "purchaseItems": [
+    {
+      "id": 1,
+      "purchaseId": 1,
+      "productId": 1,
+      "quantity": 20,
+      "costPrice": 320,
+      "total": 6400
+    },
+    {
+      "id": 2,
+      "purchaseId": 1,
+      "productId": 2,
+      "quantity": 15,
+      "costPrice": 400,
+      "total": 6000
+    },
+    {
+      "id": 3,
+      "purchaseId": 1,
+      "productId": 4,
+      "quantity": 30,
+      "costPrice": 120,
+      "total": 3600
+    },
+    {
+      "id": 4,
+      "purchaseId": 2,
+      "productId": 5,
+      "quantity": 100,
+      "costPrice": 80,
+      "total": 8000
+    },
+    {
+      "id": 5,
+      "purchaseId": 2,
+      "productId": 6,
+      "quantity": 50,
+      "costPrice": 80,
+      "total": 4000
+    }
+  ],
+
+  "expenses": [
+    {
+      "id": 1,
+      "title": "Electricity Bill",
+      "category": "Utilities",
+      "amount": 8500,
+      "date": "2026-08-05",
+      "paymentMethod": "cash",
+      "description": "Monthly electricity bill"
+    },
+    {
+      "id": 2,
+      "title": "Shop Rent",
+      "category": "Rent",
+      "amount": 25000,
+      "date": "2026-08-01",
+      "paymentMethod": "bank",
+      "description": "Monthly shop rent"
+    },
+    {
+      "id": 3,
+      "title": "Delivery Charges",
+      "category": "Transport",
+      "amount": 2500,
+      "date": "2026-08-09",
+      "paymentMethod": "cash",
+      "description": "Supplier delivery charges"
+    }
+  ],
+
+  "stockMovements": [
+    {
+      "id": 1,
+      "productId": 1,
+      "type": "stock_in",
+      "quantity": 20,
+      "reference": "PUR-1001",
+      "date": "2026-08-08",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "type": "stock_in",
+      "quantity": 15,
+      "reference": "PUR-1001",
+      "date": "2026-08-08",
+      "userId": 1
+    },
+    {
+      "id": 3,
+      "productId": 5,
+      "type": "stock_in",
+      "quantity": 100,
+      "reference": "PUR-1002",
+      "date": "2026-08-09",
+      "userId": 1
+    },
+    {
+      "id": 4,
+      "productId": 1,
+      "type": "stock_out",
+      "quantity": 2,
+      "reference": "ORD-1001",
+      "date": "2026-08-10",
+      "userId": 2
+    },
+    {
+      "id": 5,
+      "productId": 3,
+      "type": "stock_out",
+      "quantity": 1,
+      "reference": "ORD-1002",
+      "date": "2026-08-10",
+      "userId": 2
+    }
+  ]
+}
