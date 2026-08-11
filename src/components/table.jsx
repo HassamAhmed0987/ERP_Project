@@ -33,7 +33,7 @@ function Table({ title, columns, data, view }) {
                     {/* Table Head */}
                     <thead className="border-b border-slate-200 bg-slate-50">
                         <tr>
-                            {orderColumns.map((item) => (
+                            {columns.map((item) => (
                                 <th
                                     key={item.accessor}
                                     className="whitespace-nowrap px-5 py-3.5 text-xs font-semibold uppercase tracking-wide text-slate-500"
@@ -54,7 +54,7 @@ function Table({ title, columns, data, view }) {
                                 className="transition-colors duration-150 hover:bg-blue-50/40"
                             >
 
-                                {orderColumns.map((col) => {
+                                {columns.map((col) => {
 
                                     const value = row[col.accessor];
 

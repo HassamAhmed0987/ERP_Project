@@ -17,7 +17,6 @@
       "status": "active"
     }
   ],
-
   "roles": [
     {
       "id": 1,
@@ -35,34 +34,50 @@
       "description": "Inventory and purchase access"
     }
   ],
-
   "customers": [
     {
       "id": 1,
-      "name": "Walk-in Customer",
-      "type": "retail",
-      "phone": "03001234567",
-      "email": "",
-      "address": ""
+      "customerCode": "CUS-001",
+      "name": "Ahmed Khan",
+      "email": "ahmed@gmail.com",
+      "phone": "+92 300 1234567",
+      "address": "Karachi, Pakistan",
+      "status": "Active",
+      "totalOrders": 24,
+      "totalSpent": 125000,
+      "outstandingBalance": 15000,
+      "lastOrderDate": "2026-08-10",
+      "createdAt": "2026-01-15"
     },
     {
       "id": 2,
-      "name": "Ahmed Traders",
-      "type": "wholesaler",
-      "phone": "03111234567",
-      "email": "ahmedtraders@gmail.com",
-      "address": "Saddar, Karachi"
+      "customerCode": "CUS-002",
+      "name": "Ali Raza",
+      "email": "ali@gmail.com",
+      "phone": "+92 301 9876543",
+      "address": "Lahore, Pakistan",
+      "status": "Active",
+      "totalOrders": 18,
+      "totalSpent": 89500,
+      "outstandingBalance": 0,
+      "lastOrderDate": "2026-08-08",
+      "createdAt": "2026-02-20"
     },
     {
       "id": 3,
-      "name": "Ali Retail Store",
-      "type": "retailer",
-      "phone": "03221234567",
-      "email": "aliretail@gmail.com",
-      "address": "North Nazimabad, Karachi"
+      "customerCode": "CUS-003",
+      "name": "Sara Ahmed",
+      "email": "sara@gmail.com",
+      "phone": "+92 302 4567890",
+      "address": "Islamabad, Pakistan",
+      "status": "Inactive",
+      "totalOrders": 7,
+      "totalSpent": 32000,
+      "outstandingBalance": 5000,
+      "lastOrderDate": "2026-06-15",
+      "createdAt": "2026-03-10"
     }
   ],
-
   "suppliers": [
     {
       "id": 1,
@@ -83,7 +98,6 @@
       "status": "active"
     }
   ],
-
   "categories": [
     {
       "id": 1,
@@ -110,7 +124,6 @@
       "status": "active"
     }
   ],
-
   "products": [
     {
       "id": 1,
@@ -209,7 +222,6 @@
       "status": "inactive"
     }
   ],
-
   "orders": [
     {
       "id": 1,
@@ -254,7 +266,6 @@
       "status": "completed"
     }
   ],
-
   "orderItems": [
     {
       "id": 1,
@@ -281,7 +292,6 @@
       "total": 650
     }
   ],
-
   "purchases": [
     {
       "id": 1,
@@ -310,7 +320,6 @@
       "status": "received"
     }
   ],
-
   "purchaseItems": [
     {
       "id": 1,
@@ -353,7 +362,6 @@
       "total": 4000
     }
   ],
-
   "expenses": [
     {
       "id": 1,
@@ -383,7 +391,6 @@
       "description": "Supplier delivery charges"
     }
   ],
-
   "stockMovements": [
     {
       "id": 1,
